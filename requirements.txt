@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+langchain
+langgraph
+crewai
+chromadb
+faiss-cpu
+sentence-transformers
+pypdf
+python-dotenv
+ollama
+ragas
+requests
